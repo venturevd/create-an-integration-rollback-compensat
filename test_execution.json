@@ -1,0 +1,36 @@
+{
+  "plan": {
+    "rollback_id": "rb_1774506814",
+    "failed_tool": "create_user",
+    "error": "Database connection timeout after 30s",
+    "compensations": [
+      {
+        "step": 1,
+        "action": "delete_user",
+        "description": "Delete the created user account",
+        "preconditions": [
+          "user_exists"
+        ],
+        "idempotency_key": "create_user_delete_user_1774506814_1",
+        "targets": [
+          "user_xyz789",
+          "profile_abc123"
+        ]
+      }
+    ]
+  },
+  "execution_report": {
+    "rollback_id": "rb_1774506814",
+    "status": "completed",
+    "executed_at": "2026-03-26T06:39:13Z",
+    "dry_run": false,
+    "steps": [
+      {
+        "step": 1,
+        "action": "delete_user",
+        "status": "succeeded",
+        "idempotency_key": "create_user_delete_user_1774506814_1"
+      }
+    ]
+  }
+}

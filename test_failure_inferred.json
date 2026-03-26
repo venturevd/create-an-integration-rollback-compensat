@@ -1,0 +1,6 @@
+{
+  "tool_name": "publish_post",
+  "action": "create",
+  "error": "API rate limit exceeded",
+  "execution_id": "exec_def456"
+}

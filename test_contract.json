@@ -1,0 +1,40 @@
+{
+  "tools": [
+    {
+      "name": "create_user",
+      "description": "Creates a new user account",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "email": {"type": "string"},
+          "name": {"type": "string"}
+        },
+        "required": ["email"]
+      },
+      "metadata": {
+        "compensation": [
+          {
+            "type": "delete_user",
+            "desc": "Delete the created user account",
+            "preconditions": ["user_exists"],
+            "idempotent": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "process_payment",
+      "description": "Process a payment transaction",
+      "metadata": {
+        "compensation": [
+          {
+            "type": "refund_payment",
+            "desc": "Refund the transaction",
+            "preconditions": ["payment_completed"],
+            "idempotent": false
+          }
+        ]
+      }
+    }
+  ]
+}

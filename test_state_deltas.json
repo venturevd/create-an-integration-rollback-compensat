@@ -1,0 +1,4 @@
+[
+  {"resource_id": "user_xyz789", "type": "user", "action": "created"},
+  {"resource_id": "profile_abc123", "type": "profile", "action": "created"}
+]

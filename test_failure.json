@@ -1,0 +1,7 @@
+{
+  "tool_name": "create_user",
+  "action": "create",
+  "error": "Database connection timeout after 30s",
+  "execution_id": "exec_abc123",
+  "timestamp": "2025-01-15T10:30:00Z"
+}

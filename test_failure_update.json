@@ -1,0 +1,5 @@
+{
+  "tool_name": "update_profile",
+  "action": "update",
+  "error": "Validation failed: malformed data"
+}
